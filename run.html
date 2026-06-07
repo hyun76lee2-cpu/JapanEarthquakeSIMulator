@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JESIM 실행하기</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script src="assets/i18n.js" defer></script>
+</head>
+<body class="run-page" data-page-title-key="pageTitleRun">
+  <header class="run-toolbar">
+    <div class="left">
+      <a class="brand" href="index.html"><span class="logo">津</span><span data-i18n="runBrand">JESIM 실행 화면</span></a>
+    </div>
+    <div class="right">
+      <div class="language-switcher compact" aria-label="Language selector"></div>
+      <a class="btn secondary" href="index.html" data-i18n="runHome">홈</a>
+      <a class="btn secondary" href="app/jesim-7.4.0.html" target="_blank" rel="noopener" data-i18n="runNewTab">새 탭으로 열기</a>
+      <a class="btn" href="downloads/TSSIM_Windows_package.zip" download data-i18n="runDownload">TSSIM 다운로드</a>
+    </div>
+  </header>
+  <main class="iframe-wrap">
+    <iframe src="app/jesim-7.4.0.html" title="JESIM 7.4.0" allow="fullscreen; autoplay; clipboard-read; clipboard-write" allowfullscreen></iframe>
+  </main>
+</body>
+</html>
